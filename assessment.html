@@ -683,15 +683,6 @@ const archetypeContent = {
 // rank reflects depth of support (not price) — used to order the "other ways to begin" cards
 // logically around whichever offer is recommended, rather than randomly or by price.
 const offerContent = {
-  masterclass: {
-    rank: 0,
-    label: "A gentle place to start",
-    title: "The Live Conscious Conception Masterclass",
-    body: "90 minutes live on Zoom with Oshikha on Wednesday 9 December at 3 PM Irish time. Understand how stress, your nervous system and emotional wellbeing fit into your conception journey, with practices you can use that same evening.",
-    short: "Join Oshikha live on Zoom on Wednesday 9 December. 90 minutes, from home.",
-    price: "€24",
-    link: "https://merelymindful.com/workshop.html"
-  },
   oneToOne: {
     rank: 2,
     label: "What you need right now",
@@ -822,7 +813,7 @@ function getOfferTier(intensityLevel, hopelessScore, readiness) {
   if (rank >= 3) return 'oneToOne';
   if (rank === 2) return 'program';
   if (rank === 1) return 'program';
-  return 'masterclass';
+  return 'oneToOne';
 }
 
 function revealResult() {
@@ -929,7 +920,7 @@ function revealResult() {
   // Show the other 3 offers underneath as quiet cards, ordered by how close their
   // depth of support is to the recommended one — so the list reads as a logical
   // path outward from the recommendation, not a random or strictly price-based list.
-  const allTiers = ['masterclass', 'oneToOne', 'program'];
+  const allTiers = ['oneToOne', 'program'];
   const recommendedRank = offer.rank;
   const remainingTiers = allTiers
     .filter(t => t !== offerTier)
