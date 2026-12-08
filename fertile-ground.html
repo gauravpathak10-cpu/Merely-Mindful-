@@ -49,6 +49,20 @@ section{padding:5rem 0}
 .hero .label{display:block;margin-bottom:1.4rem}
 .hero h1{margin-bottom:1.4rem}
 .hero .lede{margin-bottom:1.6rem}
+/* start form */
+.card{background:var(--surface);border:1px solid var(--rule);padding:2.6rem 2.2rem;box-shadow:0 30px 60px -40px rgba(78,31,44,.5)}
+.field{margin-top:1.2rem}
+.field label{display:block;font-weight:600;color:var(--plum);font-size:1.05rem;margin-bottom:.35rem}
+.field label .opt{font-weight:400;font-style:italic;color:var(--soft);font-size:.92rem}
+.field input{width:100%;font:inherit;font-size:1.1rem;color:var(--text);background:#fff;border:1px solid var(--rule);padding:.8rem 1rem;border-radius:0;outline:none}
+.field input:focus{border-color:var(--wine)}
+.err{display:none;color:var(--wine);font-size:.92rem;font-style:italic;margin-top:.3rem}
+.invalid .err{display:block}.invalid input{border-color:var(--wine)}
+.field label.consent{font-weight:400;font-size:.95rem;color:var(--mid)}
+.consent{display:flex;gap:.7rem;align-items:flex-start;margin-top:1.4rem;font-size:.95rem;color:var(--mid);line-height:1.45}
+.consent input{margin-top:.3rem;accent-color:var(--wine);width:17px;height:17px;flex:none}
+
+
 .dates{list-style:none;margin:1.6rem 0;border-top:1px solid var(--rule)}
 .dates li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--rule);font-size:1.08rem}
 .dates b{color:var(--wine);font-weight:600}
